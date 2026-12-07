@@ -1,0 +1,6 @@
+id,ref,name,amount,reason,confidence
+1,FR-100231,Sarah Nguyen,320.0,I was in hospital on the day of the offence,0.95
+2,FR-100245,James O'Brien,277.0,Sign was covered by a tree and not visible,0.95
+10,FR-100330,Aisha Khan,300.0,Emergency vehicle exemption,0.95
+11,FR-100341,Tom Becker,150.0,Permit was displayed but not seen by officer,0.95
+12,FR-100355,Chloe Evans,1082.0,Medical emergency at the time,0.95

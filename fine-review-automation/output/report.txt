@@ -1,0 +1,13 @@
+FINE REVIEW TRIAGE REPORT
+Run time: 2026-12-07 12:42
+Total requests:        12
+Processed automatically: 5 (42%)
+Sent to human review:    7 (58%)
+
+Exception reasons:
+  - missing amount: 2
+  - missing ref: 2
+  - missing name: 2
+  - duplicate reference: 1
+  - amount must be greater than zero: 1
+  - amount exceeds auto-approve limit ($5000): 1

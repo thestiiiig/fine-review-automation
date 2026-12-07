@@ -9,8 +9,10 @@ Process:
   5. Route: valid -> auto-queue, exceptions -> human review
   6. Write report and error log
 """
+import argparse
 import csv
 import logging
+import os
 import re
 from collections import Counter
 from datetime import datetime
@@ -19,12 +21,16 @@ INPUT_FILE = "data/requests.csv"
 MAX_AMOUNT = 5000          # business rule: above this goes to a human
 MIN_CONFIDENCE = 0.75      # business rule: below this goes to a human
 
+os.makedirs("output", exist_ok=True)
+
 logging.basicConfig(
     filename="output/error_log.txt",
     filemode="w",
     level=logging.INFO,
     format="%(asctime)s | %(levelname)s | %(message)s",
 )
+
+logging.getLogger("httpx").setLevel(logging.WARNING)
 
 
 def extract_fields(text):
@@ -61,6 +67,15 @@ def validate(fields, confidence):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--llm", action="store_true",
+                        help="use the LLM extractor instead of regex")
+    args = parser.parse_args()
+    if args.llm:
+        from llm_extract import extract_fields_llm as extractor
+    else:
+        extractor = extract_fields
+
     valid, exceptions = [], []
     seen_refs = set()
 
@@ -69,7 +84,7 @@ def main():
 
     for row in rows:
         rid = row["id"]
-        fields, confidence = extract_fields(row["raw_text"])
+        fields, confidence = extractor(row["raw_text"])
         problems = validate(fields, confidence)
 
         if fields["ref"] and fields["ref"] in seen_refs:

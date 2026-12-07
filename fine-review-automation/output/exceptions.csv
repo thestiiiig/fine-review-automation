@@ -1,0 +1,8 @@
+id,ref,name,amount,reason,confidence,problems
+3,FR-100260,Priya Patel,,Vehicle was sold before the offence date,0.96,missing amount
+4,FR-100231,Sarah Nguyen,320.0,I was in hospital on the day of the offence,0.95,duplicate reference
+5,,Daniel Kim,194.0,I was not the driver,0.95,missing ref
+6,FR-100288,Maria Rossi,0.0,Already paid,0.95,amount must be greater than zero
+7,FR-100301,Liam Walker,48000.0,Wrong amount charged,0.9,amount exceeds auto-approve limit ($5000)
+8,FR-100312,,412.5,Meter was broken,0.9,missing name
+9,,,,fine is too much,0.5,missing ref; missing name; missing amount

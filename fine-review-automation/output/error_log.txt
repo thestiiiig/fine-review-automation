@@ -1,0 +1,24 @@
+2026-12-07 12:42:27,298 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:27,325 | INFO | Request 1 processed automatically
+2026-12-07 12:42:28,327 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:28,329 | INFO | Request 2 processed automatically
+2026-12-07 12:42:29,207 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:29,208 | WARNING | Request 3 sent to human review: missing amount
+2026-12-07 12:42:30,140 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:30,142 | WARNING | Request 4 sent to human review: duplicate reference
+2026-12-07 12:42:31,115 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:31,116 | WARNING | Request 5 sent to human review: missing ref
+2026-12-07 12:42:31,983 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:31,984 | WARNING | Request 6 sent to human review: amount must be greater than zero
+2026-12-07 12:42:33,105 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:33,107 | WARNING | Request 7 sent to human review: amount exceeds auto-approve limit ($5000)
+2026-12-07 12:42:34,147 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:34,149 | WARNING | Request 8 sent to human review: missing name
+2026-12-07 12:42:35,342 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:35,343 | WARNING | Request 9 sent to human review: missing ref; missing name; missing amount
+2026-12-07 12:42:36,235 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:36,237 | INFO | Request 10 processed automatically
+2026-12-07 12:42:37,129 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:37,130 | INFO | Request 11 processed automatically
+2026-12-07 12:42:38,008 | INFO | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-07 12:42:38,010 | INFO | Request 12 processed automatically
